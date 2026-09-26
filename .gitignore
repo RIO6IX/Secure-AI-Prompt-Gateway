@@ -29,7 +29,6 @@ yarn-error.log*
 .pnpm-debug.log*
 
 # env files (can opt-in for committing if needed)
-.env*
 
 # vercel
 .vercel
@@ -55,3 +54,4 @@ python_gateway/audit_logs.sqlite3
 *.sqlite3-wal
 *.sqlite3-shm
 *.tsbuildinfo
+config.bat
