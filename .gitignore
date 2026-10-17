@@ -29,7 +29,6 @@ yarn-error.log*
 .pnpm-debug.log*
 
 # env files (can opt-in for committing if needed)
-.env*
 
 # vercel
 .vercel
@@ -56,3 +55,4 @@ venv/
 
 # local test credentials
 .local-demo/
+config.bat
